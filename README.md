@@ -1,6 +1,8 @@
 # 🔐 Auth System — JWT + bcrypt + Google OAuth
 
-A production-ready authentication backend built with FastAPI.
+A production-ready authentication backend built with JWT, bcrypt, and Google OAuth 2.0
+
+![CI](https://github.com/FidelCoder7/Auth-system/actions/workflows/ci.yml/badge.svg)
 
 ## Features
 - User registration & login with JWT tokens
